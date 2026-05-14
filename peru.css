@@ -1,0 +1,26 @@
+body {
+  background-color: #f7efe5;
+  text-align: center;
+  font-family: Georgia, serif;
+  margin: 40px;
+}
+
+h1 {
+  color: #7a4e2d;
+  font-size: 55px;
+}
+
+p {
+  color: #3d2b1f;
+  font-size: 22px;
+  width: 70%;
+  margin: auto;
+  line-height: 1.6;
+}
+
+img {
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 20px;
+
+}
